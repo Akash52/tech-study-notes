@@ -53,8 +53,9 @@ Plain-language notes on things worth understanding properly — one topic at a t
 1. [Relational Model & Algebra](database/CMU-Database-Systems/01_Relational_Model_and_Algebra.md) — what a DBMS is, keys and constraints, and the 7 relational algebra operators with worked examples
 2. [Modern SQL](database/CMU-Database-Systems/02_Modern_SQL.md) — sets vs bags, logical SELECT order, GROUPING SETS, dialect chaos in strings and dates, LATERAL, CTEs and the `NOT IN` + NULL trap
 
-*Going further — two book-length guides for when the basics are done.*
+*Going further — three long-form guides for when the basics are done.*
 
+- [Database Design Mastery](database/database-design-mastery.md) — modelling a schema from requirements: entities, cardinality, keys, constraints and 1NF–3NF on one video-platform example, then indexes, transactions, migrations and interview questions
 - [SQL in Practice](database/SQL-in-Practice-Deep-Research-Edition.md) — MySQL and PostgreSQL from first query to expert: joins, window functions, indexes, isolation, zero-downtime migrations, and a failure atlas of 14 real incidents
 - [Designing Data-Intensive Apps](database/designing-data-intensive-apps-playbook.md) — Kleppmann's *DDIA* made hands-on: 12 modules building one NestJS + PostgreSQL ticketing app through replication, sharding, transactions, consensus and streams, plus a system design interview guide
 

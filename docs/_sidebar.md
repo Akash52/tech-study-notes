@@ -29,6 +29,7 @@
 
 - **Database**
   - [SQL in Practice: The 20-Year Field Guide (Deep Research Edition)](database/SQL-in-Practice-Deep-Research-Edition)
+  - [Database Design Mastery](database/database-design-mastery)
   - [DDIA Made Simple](database/designing-data-intensive-apps-playbook)
   - **CMU Database Systems**
     - [Database Notes – Lecture 1: Relational Model & Relational Algebra](database/CMU-Database-Systems/01_Relational_Model_and_Algebra)
