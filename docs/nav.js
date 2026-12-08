@@ -70,6 +70,9 @@
     'Complete Interview Preparation — GitHub Copilot Features': 'Copilot Interview Prep',
     'Git Day-to-Day Tricks & Scenarios': 'Git Tricks',
     'SQL in Practice: The 20-Year Field Guide (Deep Research Edition)': 'SQL in Practice',
+    'SQL Mastery — From Your First Query to Production Backend Engineering': 'SQL Mastery',
+    'PostgreSQL Mastery — From First SQL Query to Production Engineering': 'PostgreSQL Mastery',
+    'NoSQL Databases Mastery — From Data Modeling to Distributed System Design': 'NoSQL Databases Mastery',
     /* "DDIA" means nothing until you know the book; its real title does. */
     'DDIA Made Simple': 'Designing Data-Intensive Apps',
     /* Seven other Interview Prep guides are one stack each; this one spans 14. */

@@ -31,6 +31,9 @@
   - [SQL in Practice: The 20-Year Field Guide (Deep Research Edition)](database/SQL-in-Practice-Deep-Research-Edition)
   - [Database Design Mastery](database/database-design-mastery)
   - [DDIA Made Simple](database/designing-data-intensive-apps-playbook)
+  - [NoSQL Databases Mastery — From Data Modeling to Distributed System Design](database/nosql-databases-mastery)
+  - [PostgreSQL Mastery — From First SQL Query to Production Engineering](database/postgresql-mastery)
+  - [SQL Mastery — From Your First Query to Production Backend Engineering](database/sql-mastery)
   - **CMU Database Systems**
     - [Database Notes – Lecture 1: Relational Model & Relational Algebra](database/CMU-Database-Systems/01_Relational_Model_and_Algebra)
     - [Lecture 2 – Modern SQL (Full Engineer Notes)](database/CMU-Database-Systems/02_Modern_SQL)

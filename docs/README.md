@@ -53,10 +53,13 @@ Plain-language notes on things worth understanding properly — one topic at a t
 1. [Relational Model & Algebra](database/CMU-Database-Systems/01_Relational_Model_and_Algebra.md) — what a DBMS is, keys and constraints, and the 7 relational algebra operators with worked examples
 2. [Modern SQL](database/CMU-Database-Systems/02_Modern_SQL.md) — sets vs bags, logical SELECT order, GROUPING SETS, dialect chaos in strings and dates, LATERAL, CTEs and the `NOT IN` + NULL trap
 
-*Going further — three long-form guides for when the basics are done.*
+*Going further — six long-form guides for when the basics are done.*
 
+- [SQL Mastery](database/sql-mastery.md) — SQL from first query to production on one video-app data set: data types, constraints, logical query order, joins, views and CTEs, transactions, indexes and `EXPLAIN`, plus interview questions and labs
+- [PostgreSQL Mastery](database/postgresql-mastery.md) — building a video platform's schema and seed data in Postgres: joins, views, CASE, CTEs, date reporting and indexes, then N+1, MVCC and locks, vacuum, and a node-postgres API
 - [Database Design Mastery](database/database-design-mastery.md) — modelling a schema from requirements: entities, cardinality, keys, constraints and 1NF–3NF on one video-platform example, then indexes, transactions, migrations and interview questions
 - [SQL in Practice](database/SQL-in-Practice-Deep-Research-Edition.md) — MySQL and PostgreSQL from first query to expert: joins, window functions, indexes, isolation, zero-downtime migrations, and a failure atlas of 14 real incidents
+- [NoSQL Databases Mastery](database/nosql-databases-mastery.md) — why NoSQL exists and how to choose one: aggregates, query-driven design, the four families, sharding, quorum, CAP and consistent hashing, a Discord case study, and Redis/MongoDB/Cassandra/DynamoDB examples
 - [Designing Data-Intensive Apps](database/designing-data-intensive-apps-playbook.md) — Kleppmann's *DDIA* made hands-on: 12 modules building one NestJS + PostgreSQL ticketing app through replication, sharding, transactions, consensus and streams, plus a system design interview guide
 
 ## Interview Prep
